@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "clinko",
-  "version": "0.4.2",
+  "version": "0.4.7",
   "description": "Find people to talk to and stay in touch from the AI agent you already use.",
   "author": {
     "name": "Clinko",
