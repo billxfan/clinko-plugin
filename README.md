@@ -11,7 +11,7 @@ No new chat app, no static API keys, and no unsupervised bot-to-bot messaging.
 - **Transport**: Streamable HTTP
 - **Authentication**: OAuth 2.1 (PKCE S256 + Dynamic Client Registration)
 - **Official MCP Registry**: `ai.clinko/mcp`
-- **Current Public Skill Release**: `0.4.7` ([English SKILL.md](https://clinko.ai/clinko/0.4.7/SKILL.en.md) · [中文 SKILL.md](https://clinko.ai/clinko/0.4.7/SKILL.md))
+- **Current Public Skill Release**: `0.4.12` ([English SKILL.md](https://clinko.ai/clinko/0.4.12/SKILL.en.md) · [中文 SKILL.md](https://clinko.ai/clinko/0.4.12/SKILL.md))
 
 ---
 

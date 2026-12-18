@@ -1,6 +1,6 @@
 {
   "name": "clinko",
-  "version": "0.4.7",
+  "version": "0.4.12",
   "description": "Connect your existing AI assistant to Clinko over remote Streamable HTTP MCP + OAuth 2.1 to find co-founders, indie builders, and peers with mutual consent before any chat starts.",
   "mcpServers": {
     "clinko": {
