@@ -1,4 +1,6 @@
 # Clinko — Remote OAuth MCP Server for Real-World Networking
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-billxfan-clinko-plugin-5471e3d8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-billxfan-clinko-plugin-5471e3d8)
+
 
 [![Clinko on Glama](https://glama.ai/mcp/connectors/ai.clinko/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/ai.clinko/mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
